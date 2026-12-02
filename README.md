@@ -61,7 +61,7 @@ obtidos nas próprias contas; nenhum token foi incluído no repositório.
 ## Antes de divulgar
 
 - Envie um teste pelo formulário e confirme a ativação do FormSubmit no e-mail
-  `naqikarbon@gmail.com`. Sem essa confirmação, o serviço pode não encaminhar
+  `contato@naqikarbon.com.br`. Sem essa confirmação, o serviço pode não encaminhar
   mensagens.
 - Confira os links, imagens e recursos externos em produção. O site usa
   Tailwind CSS, Google Fonts, Font Awesome, TradingView e imagens hospedadas por
