@@ -3,6 +3,14 @@
 **Data de consulta das fontes:** 26 de novembro de 2026
 **Escopo:** páginas de serviço estáticas em `/servicos/`, seus metadados, navegação e referências. Nenhuma página foi publicada nesta etapa.
 
+## Atualização do endereço de contato
+
+Em 3 de dezembro de 2026, todas as ocorrências públicas do endereço antigo
+`contato@naqikarbon.com` foram substituídas por `contato@naqikarbon.com.br`,
+incluindo links `mailto`, textos visíveis na página inicial e nas páginas do
+blog e a menção na política de privacidade. Nenhuma alteração externa de DNS,
+caixa postal ou encaminhamento foi realizada nesta etapa.
+
 ## Revisão técnica aplicada nesta etapa
 
 Em 26 de novembro de 2026, foram aprofundadas as dimensões de atuação e entregas nas seis páginas, sem reformular integralmente o conteúdo existente:
